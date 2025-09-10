@@ -71,5 +71,4 @@ The dashboard is designed to **answer stakeholder questions**, provide **data-dr
 ## 🧑‍💻 Author  
 ## AYMAN SAYED   
 - 💼 Aspiring Data Analyst | BI Developer  
-- 🌐 Portfolio: [Your Portfolio/GitHub Pages Link]  
-- 📫 Contact: [Your Email/LinkedIn]  
+- 📫 Contact: [aymantab11@gmail.com]  
